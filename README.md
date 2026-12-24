@@ -12,7 +12,7 @@ Replace `YOUR_USERNAME/YOUR_REPO` with your repository.
 
 ```lua
 local Library = loadstring(game:HttpGet(
-    "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/Darksoul_Ui_Library.lua"
+    "https://raw.githubusercontent.com/Greensoul8410/W-Library/refs/heads/main/librarycode"
 ))()
 ```
 
